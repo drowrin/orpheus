@@ -1,5 +1,1 @@
-# <img src="public/favicon.svg" width="24" /> Orpheus
-
-My blog! Powered by Astro.
-
-Check out the live site at [drowrin.com](https://drowrin.com)
+Archived and moved to https://tangled.org/drowrin.com/drowrin.com
